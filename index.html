@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Dunon Productions</title>
+<meta name="description" content="Daniel Dunon Productions, société de production audiovisuelle à Saint-Denis : films d'entreprise et institutionnels, mariages, associations, clips, captation de concerts, webinaires et directs. Devis sur demande.">
+<link rel="canonical" href="https://ddprods.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Daniel Dunon Productions — production audiovisuelle">
+<meta property="og:description" content="Films d'entreprise et institutionnels, mariages, associations, clips, concerts, webinaires et directs. Devis sur demande.">
+<meta property="og:url" content="https://ddprods.com/">
+<meta property="og:image" content="https://ddprods.com/img/hero.webp">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230E2240'/%3E%3Ctext x='9' y='44' font-family='Helvetica,Arial' font-weight='900' font-size='28' fill='white'%3EDD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Daniel Dunon Productions","url":"https://ddprods.com/","logo":"https://ddprods.com/img/logo_navy.png","email":"danieldunon.prod@gmail.com","telephone":"+33651132915","founder":{"@type":"Person","name":"Daniel Dunon"},"address":{"@type":"PostalAddress","addressLocality":"Saint-Denis","postalCode":"93200","addressCountry":"FR"},"sameAs":["https://www.youtube.com/@ddunprod","https://www.tiktok.com/@danieldprod"]}
+</script>
+<style>
+/* VOICE  : sobre, institutionnel, phrases courtes, aucun prix, tout passe par le devis
+   IDEA   : l'écran de cinéma — l'image d'ouverture est cadrée en scope 2,39:1 entre deux bandes noires
+   PICTURE: un tournage d'interview vu derrière la caméra, puis une photo par prestation, publics variés
+   COLOUR+TYPE : blanc, bleu marine du logo #0E2240, gris clair, un rouge discret ; Helvetica Neue / Archivo
+   LAYOUT : colonne de 1200px, titres à gauche, grille de prestations 3 × 2, tout s'empile sous 600px */
+:root{color-scheme:light dark;
+ --navy:#0E2240;--red:#C8102E;
+ --bg:light-dark(#FFFFFF,#0B1830);--alt:light-dark(#F2F4F7,#10213D);--ink:light-dark(#0E2240,#EDF1F7);
+ --mute:light-dark(#536179,#A7B3C6);--line:light-dark(#DCE1E8,#22385C)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Helvetica Neue",Archivo,Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;text-wrap:balance;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:19px;line-height:1.25}
+p{margin:0}a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.alt{background:var(--alt)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:4px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:none;font-family:inherit;cursor:pointer}
+.btn.solid{background:var(--navy);border-color:var(--navy);color:#fff}
+:root[data-theme=dark] .btn.solid{background:#fff;border-color:#fff;color:var(--navy)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.solid{background:#fff;border-color:#fff;color:#0E2240}}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+/* en-tête */
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;max-width:1200px;margin:0 auto;padding:14px max(5vw,16px)}
+.logo img{height:34px!important;width:auto}
+.logo .w{display:none}
+:root[data-theme=dark] .logo .n{display:none}:root[data-theme=dark] .logo .w{display:block}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .logo .n{display:none}:root:not([data-theme=light]) .logo .w{display:block}}
+nav{display:flex;flex-wrap:wrap;gap:2px 24px;align-items:center}
+nav a{text-decoration:none;font-size:15px;padding:10px 0}nav a:hover{text-decoration:underline}
+nav .btn{min-height:42px;padding:0 16px;font-size:15px}
+/* ouverture */
+.open{padding-bottom:0}
+.open h1{font-size:clamp(34px,5vw,60px);max-width:20ch}
+.open .sub{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;justify-content:space-between;margin-top:22px}
+.open .sub p{max-width:58ch;font-size:18px;color:var(--mute)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.screen{margin-top:clamp(32px,4vw,56px);background:#000;padding:clamp(14px,2.2vw,30px) 0}
+.screen img{width:100%;aspect-ratio:2.39/1;object-fit:cover;object-position:62% 45%}
+.who{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:center;padding:18px max(5vw,16px);border-bottom:1px solid var(--line);font-size:15px;color:var(--mute)}
+.who b{color:var(--ink);font-weight:600}
+/* prestations */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:16px 64px;align-items:end;margin-bottom:40px}
+.head p{color:var(--mute);font-size:17px}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 28px}
+.svc img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:3px;margin-bottom:16px}
+.svc p{color:var(--mute);margin-top:8px;font-size:15.5px}
+.plus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px;margin-top:48px;padding-top:32px;border-top:1px solid var(--line)}
+.plus>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px 24px;align-items:start}
+.plus img{aspect-ratio:3/2;object-fit:cover;border-radius:3px}
+.plus p{color:var(--mute);font-size:15.5px;margin-top:6px}
+/* références */
+.refs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
+.ref{padding-top:20px;border-top:2px solid var(--ink)}
+.ref small{display:block;color:var(--mute);font-size:14px;margin-bottom:8px}
+.ref p{color:var(--mute);margin-top:10px;font-size:15.5px}
+.career{margin-top:40px;font-size:17px;max-width:72ch}
+.vids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:48px}
+.vids a{text-decoration:none}
+.vids img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:3px}
+.vids span{display:block;margin-top:10px;font-weight:600;font-size:15px;line-height:1.35}
+.vids small{color:var(--mute);font-size:14px}
+.vids a:hover span{text-decoration:underline}
+.more{margin-top:24px;font-size:15px}
+/* méthode */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;counter-reset:s}
+.steps li{counter-increment:s;padding-top:16px;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);display:block;font-weight:800;font-size:32px;line-height:1;margin-bottom:12px;color:var(--red)}
+.steps p{color:var(--mute);font-size:15.5px;margin-top:6px}
+.kit{margin-top:40px;font-size:15px;color:var(--mute);max-width:80ch}
+.kit b{color:var(--ink)}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px 72px}
+.contact .intro{font-size:17px;color:var(--mute);margin-top:16px;max-width:46ch}
+.direct{list-style:none;padding:0;margin:28px 0 0;font-size:17px}
+.direct li{padding:8px 0;border-top:1px solid var(--line)}
+.direct a{font-weight:600}
+form{display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font-family:inherit;font-size:16px;line-height:1.4;padding:12px 14px;border-radius:4px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:140px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.check{display:flex;gap:10px;align-items:center;font-weight:400}
+.check input{width:20px;height:20px;flex:none}
+form .btn{justify-self:start}
+#sent{font-size:15px;color:var(--mute)}
+footer{background:var(--navy);color:#C9D2E0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+footer .wrap>img{height:30px!important;width:auto}
+footer details{flex-basis:100%}footer summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:#fff}
+footer dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 18px;margin:8px 0 0}footer dd{margin:0}
+@media(max-width:900px){.head,.contact{grid-template-columns:minmax(0,1fr)}.svc,.refs{grid-template-columns:repeat(2,minmax(0,1fr))}.refs{gap:32px 32px}.plus{grid-template-columns:minmax(0,1fr)}.vids,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.svc,.refs,.vids,.steps,.two{grid-template-columns:minmax(0,1fr)}.screen img{aspect-ratio:16/10}header{position:static}.logo img{height:28px!important}.plus>div{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+ <div class="bar">
+  <a class="logo" href="#top" aria-label="Daniel Dunon Productions, accueil"><img class="n" src="img/logo_navy.png" alt="Daniel Dunon Productions" width="720" height="131"><img class="w" src="img/logo_white.png" alt="Daniel Dunon Productions" width="720" height="131"></a>
+  <nav aria-label="Menu principal">
+   <a href="#prestations">Prestations</a><a href="#references">Références</a><a href="#methode">Méthode</a>
+   <a class="btn solid" href="#contact">Demander un devis</a>
+  </nav>
+ </div>
+</header>
+
+<section class="band open" id="top">
+ <div class="wrap">
+  <h1>Des films pour vos événements, vos projets et vos plus beaux moments.</h1>
+  <div class="sub">
+   <p>Daniel Dunon Productions filme, monte et diffuse : films d'entreprise et institutionnels, mariages, associations, clips, concerts, webinaires et directs, en Île-de-France et partout où vous en avez besoin.</p>
+   <div class="ctas"><a class="btn solid" href="#contact">Demander un devis</a><a class="btn" href="#prestations">Nos prestations</a></div>
+  </div>
+ </div>
+</section>
+<div class="screen"><img src="img/hero.webp" alt="Un vidéaste filme une interview en extérieur, l'écran de la caméra montre les deux personnes interrogées" width="2000" height="1333"></div>
+<div class="who"><span>Pour les <b>entreprises</b></span><span><b>institutions</b> et collectivités</span><span><b>associations</b></span><span><b>particuliers</b></span><span><b>artistes</b> et labels</span></div>
+
+<section class="band" id="prestations">
+ <div class="wrap">
+  <div class="head">
+   <h2>Nos prestations</h2>
+   <p>Une seule équipe s'occupe de tout, de la préparation à la livraison : vous recevez un film prêt à diffuser sur votre site, vos réseaux, en salle ou à la télévision.</p>
+  </div>
+  <div class="svc">
+   <article><img src="img/entreprises.webp" alt="Une équipe filmée pendant une réunion dans un bureau" loading="lazy" width="900" height="600"><h3>Films d'entreprise</h3><p>Présenter votre activité, un savoir-faire, un lancement ou vos équipes : interviews, images d'illustration, drone selon autorisations, sous-titres.</p></article>
+   <article><img src="img/institutions.webp" alt="Un intervenant s'adresse à une salle de conférence" loading="lazy" width="900" height="600"><h3>Institutions et collectivités</h3><p>Films institutionnels, remises de prix, cérémonies, conférences et assemblées, avec le soin et la discrétion qu'exige ce type de tournage.</p></article>
+   <article><img src="img/mariages.webp" alt="Échange des alliances lors d'une cérémonie de mariage en plein air" loading="lazy" width="900" height="675"><h3>Mariages</h3><p>Mairie, cérémonie, discours et soirée filmés à deux caméras, avec le son des discours. Un film souvenir et un teaser à partager.</p></article>
+   <article><img src="img/associations.webp" alt="Trois bénévoles en tee-shirt rouge, souriants" loading="lazy" width="900" height="600"><h3>Associations</h3><p>Faire connaître vos actions, vos bénévoles et vos événements : reportages, vidéos pour vos adhérents et pour vos partenaires.</p></article>
+   <article><img src="img/clips.webp" alt="Un vidéaste filme une violoniste en studio" loading="lazy" width="900" height="600"><h3>Clips musicaux</h3><p>De l'idée au clip terminé : scénario et découpage, tournage, montage et étalonnage, version verticale pour les réseaux.</p></article>
+   <article><img src="img/concerts.webp" alt="Le public d'un concert devant une scène éclairée" loading="lazy" width="900" height="600"><h3>Concerts et spectacles</h3><p>Captation multicaméra avec le son de la console, montée en intégral ou en extraits, pour vos archives, vos réseaux ou une diffusion.</p></article>
+  </div>
+  <div class="plus">
+   <div><img src="img/directs.webp" alt="Écran de contrôle d'une caméra professionnelle en régie" loading="lazy" width="900" height="600"><div><h3>Webinaires et directs</h3><p>Régie multicaméra pour vos webinaires, conférences et émissions, diffusés en direct sur YouTube, Facebook ou votre plateforme.</p></div></div>
+   <div><img src="img/montage.webp" alt="Un monteur travaille l'étalonnage sur deux écrans" loading="lazy" width="900" height="600"><div><h3>Montage et post-production</h3><p>Montage, étalonnage, mixage et sous-titres à partir de vos images ou des nôtres. Diffusion télévisée possible sur la chaîne partenaire NOT'TV.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="references">
+ <div class="wrap">
+  <div class="head">
+   <h2>Ils nous ont confié leurs films</h2>
+   <p>Des institutions, des producteurs, des entreprises et des associations, en Île-de-France comme ailleurs.</p>
+  </div>
+  <div class="refs">
+   <div class="ref"><small>Institution · film institutionnel</small><h3>Conseil national de l'Ordre des architectes</h3><p>Les films du Prix de l'habitat, la série de portraits «&nbsp;Archi influentes&nbsp;», des webinaires réalisés en direct et la couverture du Salon des maires 2022 : interviews d'élus, conférences et émissions en direct.</p></div>
+   <div class="ref"><small>Production · séries télévisées</small><h3>Bazari Productions, pour Kwezi TV</h3><p>Réalisation, montage et moyens techniques de séries documentaires et de pastilles, dont la saison 7 d'Agir pour l'environnement.</p></div>
+   <div class="ref"><small>Entreprise · spot publicitaire</small><h3>Kréyol Evasion 95</h3><p>Un spot vidéo pour un voyage organisé, monté à partir de leurs photos et de leur voix off, avec une carte animée du trajet.</p></div>
+  </div>
+  <p class="career">Daniel Dunon, fondateur de la société, est technicien vidéo et réalisateur depuis 2016. Il a travaillé en régie et en technique pour France 24, le Sénat, Equidia, Kwezi TV et TéléAntilles.</p>
+  <div class="vids">
+   <a href="https://www.youtube.com/watch?v=IlmiQ3LhrnY"><img src="img/v_IlmiQ3LhrnY.webp" alt="" loading="lazy" width="640" height="360"><span>Replay du webinaire «&nbsp;Objectif ZAN&nbsp;», Ordre des architectes</span><small>Webinaire · 1 h 05</small></a>
+   <a href="https://www.youtube.com/watch?v=4qm4uc3l-4k"><img src="img/v_4qm4uc3l-4k.webp" alt="" loading="lazy" width="640" height="360"><span>Archi influentes : Christine Leconte, présidente du Conseil national de l'Ordre des architectes</span><small>Portrait · 1 min 41</small></a>
+   <a href="https://www.youtube.com/watch?v=1MqjvdIzxsw"><img src="img/v_1MqjvdIzxsw.webp" alt="" loading="lazy" width="640" height="360"><span>En direct du Salon des maires et des collectivités locales 2022</span><small>Direct · 42 min</small></a>
+   <a href="https://www.youtube.com/watch?v=9uf_PUtWbCQ"><img src="img/v_9uf_PUtWbCQ.webp" alt="" loading="lazy" width="640" height="360"><span>Réparer la ville pour réussir la transition écologique</span><small>Conférence · 55 min</small></a>
+   <a href="https://www.youtube.com/watch?v=sXzNi1xWlTE"><img src="img/v_sXzNi1xWlTE.webp" alt="" loading="lazy" width="640" height="360"><span>Interview de Mathieu Klein, maire de Nancy</span><small>Interview · 3 min 31</small></a>
+   <a href="https://www.youtube.com/watch?v=ibrftwp0NmY"><img src="img/v_ibrftwp0NmY.webp" alt="" loading="lazy" width="640" height="360"><span>Interview d'Anne-Claire Mialot, directrice générale de l'ANRU</span><small>Interview · 1 min 39</small></a>
+   <a href="https://www.youtube.com/watch?v=K7qcJ9lTscc"><img src="img/v_K7qcJ9lTscc.webp" alt="" loading="lazy" width="640" height="360"><span>Douaisis Demain, le magazine qui veut transformer le Nord-Pas-de-Calais</span><small>Magazine · 8 min 37</small></a>
+   <a href="https://www.youtube.com/watch?v=UNJPcQA-sQs"><img src="img/v_UNJPcQA-sQs.webp" alt="" loading="lazy" width="640" height="360"><span>Marius Modeste &amp; MM Sax en concert à l'Espace Chevreul, Nanterre</span><small>Concert · 4 min 01</small></a>
+  </div>
+  <p class="more">Pour l'Ordre des architectes : <a href="https://www.youtube.com/playlist?list=PLBYpf2cYlCtgrOcEQNz03WWj__5yu59R3">la série de portraits Archi influentes</a> et <a href="https://www.youtube.com/playlist?list=PLBYpf2cYlCthyxQGDbhetuk0KtfQrc5Xw">les 49 vidéos du Salon des maires 2022</a>. Nos autres films sont sur <a href="https://www.youtube.com/@ddunprod">notre chaîne YouTube</a>.</p>
+ </div>
+</section>
+
+<section class="band" id="methode">
+ <div class="wrap">
+  <div class="head"><h2>Comment nous travaillons</h2><p>Un interlocuteur unique du premier échange à la livraison.</p></div>
+  <ol class="steps">
+   <li><h3>Échange et devis</h3><p>Vous décrivez votre projet, nous vous envoyons un devis adapté sous 48 heures.</p></li>
+   <li><h3>Préparation et tournage</h3><p>Repérage, plan de tournage, puis le jour J en Île-de-France ou en déplacement.</p></li>
+   <li><h3>Montage et corrections</h3><p>Une première version, puis vos retours avant la version finale.</p></li>
+   <li><h3>Livraison</h3><p>Fichiers prêts pour le web, les réseaux, la projection ou la télévision.</p></li>
+  </ol>
+  <p class="kit"><b>Notre matériel :</b> Canon EOS R6 Mark II en 4K, GoPro, drone DJI Air 2S, caméras PTZ, micros sans fil Rode Wireless PRO, régies ATEM Mini Extreme ISO et YoloBox, montage et étalonnage sous DaVinci Resolve Studio.</p>
+ </div>
+</section>
+
+<section class="band alt" id="contact">
+ <div class="wrap contact">
+  <div>
+   <h2>Demander un devis</h2>
+   <p class="intro">Chaque projet est différent : décrivez-nous le vôtre et nous vous répondons avec un devis adapté. Notre brochure tarifaire vous est envoyée sur simple demande.</p>
+   <ul class="direct">
+    <li>E-mail : <a href="mailto:danieldunon.prod@gmail.com">danieldunon.prod@gmail.com</a></li>
+    <li>Téléphone : <a href="tel:+33651132915">06 51 13 29 15</a></li>
+    <li>Basés à Saint-Denis (93), nous nous déplaçons partout en France.</li>
+   </ul>
+  </div>
+  <form id="f" novalidate>
+   <div class="two"><label>Nom<input id="n" autocomplete="name" required></label><label>Structure<input id="s" autocomplete="organization" placeholder="Entreprise, association, particulier…"></label></div>
+   <div class="two"><label>E-mail<input id="e" type="email" autocomplete="email" required></label><label>Téléphone<input id="p" type="tel" autocomplete="tel"></label></div>
+   <div class="two"><label>Type de projet<select id="t"><option>Film d'entreprise</option><option>Film institutionnel</option><option>Mariage</option><option>Association</option><option>Clip musical</option><option>Concert ou spectacle</option><option>Webinaire ou direct</option><option>Montage seul</option><option>Autre</option></select></label><label>Date et lieu<input id="d" placeholder="Ex. 14 mars 2027, Lyon"></label></div>
+   <label>Votre projet<textarea id="m" required placeholder="Ce que vous voulez filmer, la durée de l'événement, l'usage prévu du film…"></textarea></label>
+   <label class="check"><input type="checkbox" id="b" checked> Je souhaite recevoir la brochure tarifaire</label>
+   <button class="btn solid" type="submit">Préparer ma demande par e-mail</button>
+   <p id="sent" aria-live="polite">Votre messagerie s'ouvre avec la demande prête à envoyer à danieldunon.prod@gmail.com.</p>
+  </form>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <img src="img/logo_white.png" alt="Daniel Dunon Productions" width="720" height="131" loading="lazy">
+  <span>© 2026 Daniel Dunon Productions · <a href="https://www.youtube.com/@ddunprod">YouTube</a> · <a href="https://www.tiktok.com/@danieldprod">TikTok</a></span>
+  <details><summary>Mentions légales</summary>
+   <dl>
+    <dt>Éditeur</dt><dd>Daniel Dunon Productions, SASU, Saint-Denis (93200)</dd>
+    <dt>SIREN</dt><dd>847 538 584 · code NAF 5911A</dd>
+    <dt>Directeur de la publication</dt><dd>Daniel Dunon · danieldunon.prod@gmail.com · 06 51 13 29 15</dd>
+    <dt>Hébergement</dt><dd>GitHub Pages, GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</dd>
+    <dt>Photographies</dt><dd>Photos d'illustration issues de Pexels (licence libre), vignettes extraites de nos films.</dd>
+    <dt>Cookies</dt><dd>Ce site ne dépose aucun cookie et ne mesure pas l'audience.</dd>
+   </dl>
+  </details>
+ </div>
+</footer>
+
+<script>
+{
+const f=document.getElementById("f"),out=document.getElementById("sent");
+f.addEventListener("submit",e=>{e.preventDefault();
+ const g=id=>document.getElementById(id).value.trim();
+ if(!g("n")||!g("e")||!g("m")){out.textContent="Indiquez au moins votre nom, votre e-mail et quelques mots sur votre projet.";return}
+ const brochure=document.getElementById("b").checked?"\n\nJe souhaite recevoir la brochure tarifaire.":"";
+ const body=`Nom : ${g("n")}\nStructure : ${g("s")}\nE-mail : ${g("e")}\nTéléphone : ${g("p")}\nType de projet : ${g("t")}\nDate et lieu : ${g("d")}\n\n${g("m")}${brochure}`;
+ location.href="mailto:danieldunon.prod@gmail.com?subject="+encodeURIComponent("Demande de devis : "+g("t"))+"&body="+encodeURIComponent(body);
+ out.textContent="Votre messagerie s'ouvre avec la demande. Si rien ne s'ouvre, écrivez directement à danieldunon.prod@gmail.com.";
+});
+}
+</script>
+</body>
+</html>
